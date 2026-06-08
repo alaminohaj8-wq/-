@@ -1,4 +1,19 @@
-# Gradle files
+ 
+keystore
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprof
+google-services.json# 
+*.keystore
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprofGradle files
 .gradle/
 build/
 
@@ -7,14 +22,7 @@ local.properties
 
 # Log/OS Files
 *.log
-
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
+metadata.json
 
 # IntelliJ
 *.iml
@@ -24,11 +32,16 @@ deploymentTargetDropDown.xml
 render.experimental.xml
 
 # Keystore files
-*.jks
-*.keystore
-
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
-*.hprof
+*.jkslocal.propertiesmetadata.jsonmisc.xmlrender.experimental.xmldeploymentTargetDropDown.xml{
+  "rules": {
+    ".read": true,
+    ".write": true
+  }
+}
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.aab
+*.apk
+output-
